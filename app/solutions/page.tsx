@@ -6,8 +6,8 @@ export default function SolutionsPage() {
     <>
       <Navbar />
       <main className="mx-auto max-w-3xl px-4 py-12 sm:px-6">
-        <div className="glass-panel p-8">
-          <h1 className="text-center text-3xl font-bold text-slate-900">
+        <div className="glass-panel p-8 text-center">
+          <h1 className="text-5xl font-light tracking-tight text-slate-900 sm:text-6xl md:text-7xl">
             Solutions
           </h1>
           <p className="mx-auto mt-4 max-w-xl text-center text-slate-600">

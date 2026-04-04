@@ -63,7 +63,7 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
         }}
         className="fixed left-0 top-0 z-20 flex h-full flex-col overflow-hidden border-r border-white/40 bg-white/45 backdrop-blur-xl"
       >
-        <div className="flex flex-1 flex-col gap-3 px-2 pt-4">
+        <div className="flex flex-1 flex-col gap-4 px-2 pt-4">
           <Link
             href="/landing"
             className={`flex min-h-[44px] min-w-0 items-center rounded-xl px-1 py-1.5 transition-colors hover:bg-white/50 focus-visible:outline focus-visible:ring-2 focus-visible:ring-violet-400/50 ${
@@ -81,8 +81,8 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
               priority
             />
             {sidebarExpanded ? (
-              <span className="min-w-0 truncate text-medium font-bold leading-tight tracking-tight text-slate-800 sm:text-xl">
-                Nova
+              <span className="min-w-0 truncate text-medium font-mono leading-tight tracking-tight text-slate-800 sm:text-xl">
+                CallPal
               </span>
             ) : (
               <span className="sr-only">Nova — home</span>
@@ -93,8 +93,8 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
             href="/dashboard/new"
             title={newTitle}
             aria-current={newWorkspaceActive ? "page" : undefined}
-            className={`flex min-h-[38px] items-center gap-2 overflow-hidden rounded-xl border border-white/70 bg-white/80 px-3 py-2 text-sm font-semibold text-slate-700 shadow-sm transition-all duration-150 hover:bg-white hover:shadow-md ${
-              sidebarExpanded ? "justify-start" : "justify-center px-2"
+            className={`flex min-h-[38px] items-center gap-2 overflow-hidden rounded-xl border border-white/70 bg-white/80 px-3 py-2 text-medium font-semibold text-slate-700 shadow-sm transition-all duration-150 hover:bg-white hover:shadow-md ${
+              sidebarExpanded ? "justify-center" : "justify-center px-2"
             } ${
               newWorkspaceActive
                 ? "bg-white/90 shadow-sm ring-1 ring-slate-200/80"
@@ -114,7 +114,7 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
           </Link>
 
           <div
-            className="h-px w-full shrink-0 bg-gradient-to-r from-transparent via-slate-300/55 to-transparent"
+            className="h-1 w-full shrink-0 bg-gradient-to-r from-purple-300 to-purple-400 via-blue-300 to-transparent"
             aria-hidden
           />
 
@@ -125,7 +125,7 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
                 <Link
                   key={href}
                   href={href}
-                  className={`flex min-h-[38px] items-center gap-3 overflow-hidden rounded-xl px-5 py-4 text-sm font-medium transition-all duration-150 ${
+                  className={`flex min-h-[38px] items-center gap-3 overflow-hidden rounded-xl px-5 py-4 text-medium font-semibold transition-all duration-150 ${
                     active
                       ? "bg-white/90 text-slate-900 shadow-sm ring-1 ring-slate-200/80"
                       : "text-slate-600 hover:bg-linear-to-r from-purple-300 to-blue-500 hover:text-slate-50 "
@@ -151,7 +151,7 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
           </nav>
         </div>
 
-        <div className="mx-2 my-2 h-px shrink-0 bg-gradient-to-r from-transparent via-slate-300/45 to-transparent" />
+        <div className="mx-4 my-2 h-1 w-full shrink-0 bg-gradient-to-r from-purple-300 to-purple-400 via-blue-300 to-transparent" />
 
         <div
           className={`flex flex-row flex-nowrap items-center gap-2 px-2 pb-4 pt-2 ${
@@ -165,7 +165,7 @@ export function DashboardShell({ children }: { children: React.ReactNode }) {
           >
             <User size={18} strokeWidth={1.8} className="shrink-0" />
             <span
-              className="overflow-hidden whitespace-nowrap text-sm font-medium transition-[opacity,max-width] duration-200"
+              className="overflow-hidden whitespace-nowrap text-medium font-semibold transition-[opacity,max-width] duration-200"
               style={{
                 opacity: sidebarExpanded ? 1 : 0,
                 maxWidth: sidebarExpanded ? 100 : 0,
